@@ -1,0 +1,25 @@
+nav {
+  display: flex;
+  gap: 35px;
+  background-color: black;
+  color: white;
+}
+
+li {
+  list-style-type: none;
+  padding: 23px;
+}
+
+a li {
+  color: white;
+}
+
+*{
+  margin: 0;
+  padding: 0;
+}
+
+.red{
+  background-color: red;
+  color: white;
+}

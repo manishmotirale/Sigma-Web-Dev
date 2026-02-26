@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Float N Clear</title>
+    <style>
+        .carts{
+            border: 2px solid black;
+            display: flow-root;
+        }
+
+        img{
+            float: left;
+        }
+
+        .cart{
+            border: 2px solid red;
+        }
+
+        .cart:nth-child(3){
+            background-color: aqua;
+            clear: right;
+        }
+    </style>
+</head>
+<body>
+    <div class="carts ">
+        <img src="man beach.jpeg" width="230px">
+        <div class="cart">
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Suscipit earum, voluptatum vero laborum omnis nulla facere ipsa magni. Velit quasi eum hic. Harum!</p>
+        </div>
+        <div class="cart">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Sit fugit maiores nisi alias, nostrum, quaerat quae rem est repellendus omnis expedita in nemo quas dolor, reprehenderit modi. Veritatis, at a quam dolore, sunt sapiente nobis magnam doloribus inventore totam ratione distinctio tempore odio dolor molestias quis labore quos itaque reiciendis! Eius cupiditate soluta id sunt, exercitationem optio illum porro doloribus, expedita laudantium neque sint repellendus nostrum voluptas! Sint natus distinctio ea aut alias quam enim saepe deleniti quaerat nihil incidunt, eum minima voluptate id accusantium quasi tempora fuga veritatis nam labore modi sunt ab nisi aliquam! Sunt fugiat quasi veritatis earum ratione. Inventore veritatis commodi dicta totam, cum sequi porro hic necessitatibus repudiandae quae provident velit tenetur ullam, eligendi suscipit sint minima blanditiis culpa quibusdam autem exercitationem, obcaecati unde temporibus! Excepturi ipsum porro accusamus, sequi amet voluptate sit exercitationem, provident pariatur consectetur ea debitis unde dicta! Amet enim at veniam velit asperiores, eum veritatis voluptates, dolore ad modi accusantium debitis cupiditate nobis facilis quis rerum nisi explicabo pariatur quas alias odit. Perspiciatis laudantium molestias assumenda nihil deserunt repudiandae excepturi tenetur, numquam omnis et velit quae, incidunt officia eum soluta. Dignissimos, saepe recusandae harum debitis sed, rerum impedit repellat hic, fugiat quidem quasi neque! Ullam accusantium quidem tempore minus repellat veniam itaque officia doloremque sit natus, sint possimus a enim ea dolores illo.</div>
+        <div class="cart">Cart3</div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Animation</title>
+    <style>
+        .container{
+            background-color: grey;
+            height: 80vh;
+            width: 80vw;
+        }
+
+        @keyframes ManishKaAnime {
+            from{
+                background-color: red;
+            }
+
+            to{
+                transform: translateY(1000px);
+                background-color: rgb(14, 223, 108);
+            }
+        }
+
+        @keyframes Manish {
+            0%{
+                transform: rotate(60deg);
+            }
+            25%{
+                transform: rotate(150deg);
+            }
+            50%{
+                transform: scale(2);
+            }
+            75%{
+                transform: translateY(1000px);
+            }
+            100%{
+                transform: skewY(30deg);
+            }
+        }
+
+        .box{
+            width: 34px;
+            height: 45px;
+            /* background-color: aqua;
+            animation-name: ManishKaAnime;
+            animation-duration: 5s;
+            animation-iteration-count: infinite;
+            animation-timing-function: ease-out;
+            animation-delay: 0s;
+            animation-direction: alternate-reverse; */
+
+            /* name duration timingfunction delay iteration-count direction fill-mode */
+
+            animation: ManishKaAnime 3s ease-in-out 1s infinite alternate-reverse, Manish 3s ease-out 1s infinite;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box"> Manish</div>
+    </div>
+</body>
+</html>

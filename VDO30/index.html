@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Media Query</title>
+    <style>
+        body{
+            background-color: red;
+        }
+
+        @media only screen and (min-width: 455px){
+            body{
+                background-color: blue;
+            }
+
+            .boxes{
+                flex-direction: column;
+            }
+        }
+
+        .boxes{
+         display: flex;   
+        }
+
+        .box{
+            width: 344px;
+            height: 344px;
+            margin: px;
+            padding: 4px;
+            background-color: aqua;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        Hey I am red body guy!
+    </div>
+
+    <div class="boxes">
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+    </div>
+</body>
+</html>

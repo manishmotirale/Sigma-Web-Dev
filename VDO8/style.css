@@ -1,0 +1,11 @@
+.red{ /*class*/
+    color: red;
+}
+
+.bg-yellow{
+    background-color: yellow;
+}
+
+#firstdiv{ /* id*/
+    background-color: aqua;
+}

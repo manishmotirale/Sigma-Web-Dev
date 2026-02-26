@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS Card Design</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        background-color: gray;
+      }
+
+      .card {
+        background-color: white;
+        width: 210px;
+        height: 400px;
+        border-radius: 15px;
+      }
+
+      .image {
+        padding: 10px;
+      }
+
+      .image img {
+        border-radius: 15px;
+      }
+
+      .content {
+        padding: 3px 13px;
+      }
+
+      .capsules {
+        padding: 0 20px;
+      }
+
+      .capsules span {
+        border: 2px solid rgb(0, 0, 0);
+        padding: 0px 6px;
+        font-size: 15px;
+        border-radius: 7px;
+      }
+      .button {
+        text-align: center;
+      }
+
+      .button button {
+        padding: 4px 7px;
+        border-radius: 9px;
+        color: darkblue;
+        background-color: lightblue;
+        font-size: 12px;
+        margin-top: 5px;
+      }
+
+      .button button:hover {
+        background-color: blue;
+        color: aqua;
+      }
+      .content p {
+        font-size: 14px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="card">
+      <div class="image">
+        <img width="190" src="man beach.jpeg" alt="" />
+      </div>
+
+      <div class="capsules">
+        <span>Nature</span>
+        <span>Land</span>
+      </div>
+      <div class="content">
+        <h1>Manish</h1>
+        <p>
+          Lorem ipsum, dolor sit amet consectetur adipisicing elit. Temporibus
+          ipsa tenetur quaerat in quia, adipisci totam consectetur, atque saepe
+          molestiae qui, suscipit laudantium?
+        </p>
+      </div>
+      <div class="button">
+        <button>Read More</button>
+      </div>
+    </div>
+  </body>
+</html>

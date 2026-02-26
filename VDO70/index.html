@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inserting and Removing Ele's using JS</title>
+    <style>
+        .box {
+            color: red;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="box">Hey I am Manish</div>
+    </div>
+
+    <script>
+        // let div = document.createElement("div");
+        // div.innerHTML = "I have been inserted <b> By Manish</b>";
+        // div.setAttribute("class", "created");
+        // document.querySelector(".container").append(div);
+
+        let cont = document.querySelector(".container");
+        cont.insertAdjacentHTML("beforebegin", <b>I am here guys</b>);
+    </script>
+</body>
+
+</html>
